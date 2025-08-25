@@ -1,0 +1,105 @@
+name: 🐛 버그 리포트
+description: 버그나 예상과 다른 동작을 발견했을 때 사용하세요
+title: "[버그] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        버그 리포트를 작성해주셔서 감사합니다! 가능한 한 자세히 작성해주시면 빠른 해결에 도움이 됩니다.
+
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: 🐛 버그 설명
+      description: 발생한 버그에 대해 명확하고 간결하게 설명해주세요
+      placeholder: 예) PRD 생성 중에 "AI 응답 오류"가 발생하며 진행되지 않습니다
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: 🔄 재현 방법
+      description: 버그를 재현하는 단계를 순서대로 작성해주세요
+      placeholder: |
+        1. '설정' 아이콘을 클릭한다
+        2. 'Gemini API Key'를 입력한다
+        3. 'PRD 생성' 단계로 이동한다
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: ✅ 예상 동작
+      description: 어떤 동작을 예상했는지 설명해주세요
+      placeholder: PRD가 정상적으로 생성되어야 합니다
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: ❌ 실제 동작
+      description: 실제로 어떤 일이 발생했는지 설명해주세요
+      placeholder: "AI 응답 오류" 메시지가 표시되며 더 이상 진행되지 않습니다
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: 🌐 브라우저
+      description: 사용 중인 브라우저를 선택해주세요
+      options:
+        - Chrome
+        - Firefox
+        - Safari
+        - Edge
+        - 기타
+    validations:
+      required: true
+
+  - type: input
+    id: browser-version
+    attributes:
+      label: 🔢 브라우저 버전
+      description: 브라우저 버전을 입력해주세요
+      placeholder: 예) Chrome 120.0.6099.109
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: 📱 기기 유형
+      description: 사용한 기기를 선택해주세요
+      options:
+        - 데스크톱 (Windows)
+        - 데스크톱 (macOS)
+        - 데스크톱 (Linux)
+        - 모바일 (iOS)
+        - 모바일 (Android)
+        - 태블릿
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: 📎 추가 정보
+      description: 스크린샷, 콘솔 오류 메시지, 또는 기타 유용한 정보가 있다면 첨부해주세요
+      placeholder: 콘솔에서 오류 메시지를 확인했다면 복사해서 붙여넣어 주세요
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: ✋ 확인사항
+      description: 이슈 작성 전 확인해주세요
+      options:
+        - label: API Key가 올바르게 설정되어 있는지 확인했습니다
+          required: false
+        - label: 브라우저를 새로고침하거나 다시 시도해봤습니다
+          required: false
+        - label: 유사한 이슈가 이미 보고되지 않았는지 확인했습니다
+          required: true

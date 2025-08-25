@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📧 이메일 문의
+    url: mailto:info@frentis.co.kr
+    about: 개발사에 직접 문의하기
+  - name: 🏢 프렌티스 홈페이지
+    url: https://frentis.co.kr
+    about: 회사 정보 및 다른 서비스 확인하기
+  - name: 🌐 Vibe Coding AI-DLC
+    url: https://vibe-coding.frentis.co.kr
+    about: 애플리케이션 바로가기
